@@ -1,0 +1,74 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Alice Johnson",
+            "date": "2026-07-12",
+            "role": "Frontend Developer",
+            "company": "TechNova"
+        },
+        {
+            "id": 2,
+            "name": "Brian Smith",
+            "date": "2026-06-28",
+            "role": "Backend Developer",
+            "company": "CodeCraft"
+        },
+        {
+            "id": 3,
+            "name": "Charlotte Lee",
+            "date": "2026-05-15",
+            "role": "UI/UX Designer",
+            "company": "PixelWorks"
+        },
+        {
+            "id": 4,
+            "name": "Daniel Brown",
+            "date": "2026-04-03",
+            "role": "DevOps Engineer",
+            "company": "CloudSync"
+        },
+        {
+            "id": 5,
+            "name": "Emma Davis",
+            "date": "2026-03-19",
+            "role": "Product Manager",
+            "company": "NextGen Labs"
+        },
+        {
+            "id": 6,
+            "name": "Frank Wilson",
+            "date": "2026-02-11",
+            "role": "QA Engineer",
+            "company": "BugFree Solutions"
+        },
+        {
+            "id": 7,
+            "name": "Grace Martinez",
+            "date": "2026-01-25",
+            "role": "Data Analyst",
+            "company": "Insight Analytics"
+        },
+        {
+            "id": 8,
+            "name": "Henry Taylor",
+            "date": "2025-12-30",
+            "role": "Software Engineer",
+            "company": "ByteForge"
+        },
+        {
+            "id": 9,
+            "name": "Isabella Moore",
+            "date": "2025-11-17",
+            "role": "Cybersecurity Analyst",
+            "company": "SecureNet"
+        },
+        {
+            "id": 10,
+            "name": "Jack Anderson",
+            "date": "2025-10-08",
+            "role": "Full Stack Developer",
+            "company": "InnovateX"
+        }
+    ]
+}
