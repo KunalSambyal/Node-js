@@ -36,7 +36,7 @@ Contains in-depth notes and runnable code for foundational Node.js concepts:
 
 ---
 
-## ⚡ How to Run Code Examples Locally
+## How to Run Code Examples Locally
 
 1. **Navigate to the `basics` directory**:
 
