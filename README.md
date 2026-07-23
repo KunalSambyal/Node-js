@@ -13,6 +13,10 @@ Node-Js/
 │   ├── README.md          # Comprehensive master notes on Node.js core & async architecture
 │   ├── data.json          # Sample JSON dataset used for file system & array operations
 │   └── package.json       # Project dependencies & npm scripts
+├── typescript-setup/
+│   ├── src/index.ts       # TypeScript Node.js setup & type system demonstration
+│   ├── tsconfig.json      # Compiler configuration options
+│   └── README.md          # Complete TypeScript setup & fundamentals guide
 ├── mini-projects/
 │   └── cli-notes-app/     # CLI Notes App using process.argv & fs persistence
 └── README.md
@@ -35,6 +39,15 @@ Contains in-depth notes and runnable code for foundational Node.js concepts:
 
 **Read full notes**: [`basics/README.md`](./basics/README.md)  
 **Run code demo**: [`basics/index.js`](./basics/index.js)
+
+---
+
+### 2. [`typescript-setup/`](./typescript-setup/) - TypeScript for Node.js
+
+Complete guide to setting up TypeScript with Node.js, `tsconfig.json` compiler options, npm build scripts (`tsx watch`, `tsc`), primitives, interfaces, and type aliases.
+
+**Read full guide**: [`typescript-setup/README.md`](./typescript-setup/README.md)  
+**Run TS demo**: `cd typescript-setup && npm run dev`
 
 ---
 
