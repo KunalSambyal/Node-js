@@ -13,6 +13,8 @@ Node-Js/
 │   ├── README.md          # Comprehensive master notes on Node.js core & async architecture
 │   ├── data.json          # Sample JSON dataset used for file system & array operations
 │   └── package.json       # Project dependencies & npm scripts
+├── mini-projects/
+│   └── cli-notes-app/     # CLI Notes App using process.argv & fs persistence
 └── README.md
 ```
 
@@ -36,31 +38,24 @@ Contains in-depth notes and runnable code for foundational Node.js concepts:
 
 ---
 
-## ⚡ How to Run Code Examples Locally
+## Mini Projects
 
-1. **Navigate to the `basics` directory**:
+- [`CLI Notes App`](./mini-projects/cli-notes-app/)
 
-    ```bash
-    cd basics
-    ```
+---
 
-2. **Install dependencies** (if required):
-
-    ```bash
-    npm install
-    ```
-
-3. **Execute the main demonstration script**:
+## How to Run Code Examples Locally
 
 ```bash
-    node index.js
+cd basics
+node index.js
 ```
 
 ---
 
 ## Learning Roadmap & Phases
 
-This repository follows a structured learning roadmap outlined:
+This repository follows a structured learning roadmap:
 
 1. **Phase 1**: Node.js Core & Async JavaScript (Current)
 2. **Phase 2**: HTTP & Express.js REST APIs
@@ -75,4 +70,4 @@ This repository follows a structured learning roadmap outlined:
 
 ## Author
 
-**_Kunal Sambyal_**
+**Kunal Sambyal**

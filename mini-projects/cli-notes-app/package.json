@@ -1,0 +1,11 @@
+{
+    "name": "process-module",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {},
+    "keywords": [],
+    "author": "Kunal Sambyal",
+    "license": "ISC",
+    "type": "commonjs"
+}
