@@ -1,6 +1,27 @@
-# Node.js Learning & Backend Development
+# Node.js & TypeScript Backend Development
 
-Welcome to the Node.js learning repository! This repo contains structured notes, hands-on code examples, module breakdowns, and practical exercises covering Node.js core concepts and backend development.
+Welcome to the Node.js learning repository! This repo contains structured notes, hands-on TypeScript code examples, core module breakdowns, and practical mini-projects covering Node.js architecture and backend development.
+
+---
+
+## Recommended Learning Path
+
+Since all backend code in this repository is written in **TypeScript**, follow this step-by-step learning path:
+
+1. **Step 1: [`typescript-setup/`](./typescript-setup/) (Prerequisite)**
+    - Learn why TypeScript exists (Static vs Dynamic typing).
+    - Configure `tsconfig.json` compiler options line-by-line.
+    - Set up npm scripts (`tsx watch`, `tsc`, `node dist/`).
+    - Master TypeScript fundamentals (`interface`, `type`, `tuples`, defensive types `unknown`/`never`).
+
+2. **Step 2: [`basics/`](./basics/) (Node.js Core APIs in TypeScript)**
+    - Master Node.js runtime architecture and built-in modules in TypeScript.
+    - Core Modules: `os`, `crypto`, `url`, `events` (EventEmitter), `stream`, `path`, `fs`.
+    - Async Execution: Call Stack, recursion limits, and Event Loop priority queues (`process.nextTick`, `Promise`, `setTimeout`, `setImmediate`).
+
+3. **Step 3: [`mini-projects/`](./mini-projects/) (Hands-on Practice)**
+    - Build practical command-line tools using TypeScript and Node.js core APIs.
+    - [`cli-notes-app`](./mini-projects/cli-notes-app/): CLI notes manager with process argument parsing and async `fs/promises` persistence.
 
 ---
 
@@ -8,69 +29,54 @@ Welcome to the Node.js learning repository! This repo contains structured notes,
 
 ```text
 Node-Js/
-├── basics/
-│   ├── index.js           # Hands-on runnable code covering Node.js concepts & Event Loop
-│   ├── README.md          # Comprehensive master notes on Node.js core & async architecture
-│   ├── data.json          # Sample JSON dataset used for file system & array operations
-│   └── package.json       # Project dependencies & npm scripts
 ├── typescript-setup/
 │   ├── src/index.ts       # TypeScript Node.js setup & type system demonstration
 │   ├── tsconfig.json      # Compiler configuration options
 │   └── README.md          # Complete TypeScript setup & fundamentals guide
+├── basics/
+│   ├── index.ts           # Core Node.js modules & Event Loop in TypeScript
+│   ├── README.md          # Comprehensive master notes on Node.js core & async architecture
+│   ├── data.json          # Sample JSON dataset used for file system & array operations
+│   └── package.json       # Project dependencies & npm scripts
 ├── mini-projects/
-│   └── cli-notes-app/     # CLI Notes App using process.argv & fs persistence
-└── README.md
+│   └── cli-notes-app/     # CLI Notes App using process.argv & fs/promises persistence
+└── README.md              # Root repository overview (This file)
 ```
 
 ---
 
-## Modules Overview
+## How to Run Code Examples
 
-### 1. [`basics/`](./basics/) - Node.js Core Fundamentals
+### Step 1: TypeScript Setup Demo
 
-Contains in-depth notes and runnable code for foundational Node.js concepts:
+```bash
+cd typescript-setup
+npm install
+npm run dev
+```
 
-- **Global Objects**: `global`, `process` (env, argv, pid, cwd), `__dirname`, `__filename`, `Buffer`, `console`, and Timer globals.
-- **Module Systems**: CommonJS (`require` / `module.exports`) vs ES Modules (`import` / `export`).
-- **Path & File System**: Path resolution with `path.join()`, sync vs async file handling using `fs` module, JSON parsing (`JSON.parse` / `JSON.stringify`).
-- **Array Higher-Order Methods**: Practical code examples for `map()`, `filter()`, `find()`, `some()`, `every()`, `reduce()`, and array cleanup patterns like `filter(Boolean)`.
-- **Call Stack Execution**: LIFO stack mechanics, function execution contexts, and recursion stack overflow limits.
-- **Node.js Event Loop Priority**: Synchronous code ➔ `process.nextTick()` microtasks ➔ Promise microtasks ➔ Macrotasks / Event Loop phases (`setTimeout`, `setImmediate`).
-
-**Read full notes**: [`basics/README.md`](./basics/README.md)  
-**Run code demo**: [`basics/index.js`](./basics/index.js)
-
----
-
-### 2. [`typescript-setup/`](./typescript-setup/) - TypeScript for Node.js
-
-Complete guide to setting up TypeScript with Node.js, `tsconfig.json` compiler options, npm build scripts (`tsx watch`, `tsc`), primitives, interfaces, and type aliases.
-
-**Read full guide**: [`typescript-setup/README.md`](./typescript-setup/README.md)  
-**Run TS demo**: `cd typescript-setup && npm run dev`
-
----
-
-## Mini Projects
-
-- [`CLI Notes App`](./mini-projects/cli-notes-app/)
-
----
-
-## How to Run Code Examples Locally
+### Step 2: Node.js Basics Demo (TypeScript)
 
 ```bash
 cd basics
-node index.js
+npm install
+npm run dev
+```
+
+### Step 3: CLI Notes App
+
+```bash
+cd mini-projects/cli-notes-app
+node index.js show
 ```
 
 ---
 
 ## Learning Roadmap & Phases
 
-This repository follows a structured learning roadmap:
+This repository follows a structured learning roadmap outlined in [`Follow.md`](./Follow.md):
 
-1. **Phase 1**: Node.js Core & Async JavaScript (Current)
+1. **Phase 1**: Node.js Core & Async JavaScript / TypeScript (Current)
 2. **Phase 2**: HTTP & Express.js REST APIs
 3. **Phase 3**: Databases & ORMs (MySQL, PostgreSQL, Prisma)
 4. **Phase 4**: Authentication & Authorization (JWT, Sessions, Passwords)
@@ -83,4 +89,4 @@ This repository follows a structured learning roadmap:
 
 ## Author
 
-**Kunal Sambyal**
+**_Kunal Sambyal_**

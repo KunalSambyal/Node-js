@@ -1,16 +1,22 @@
 {
     "name": "node-basics",
     "version": "1.0.0",
-    "description": "",
+    "description": "Node.js core fundamentals & Event Loop demonstration with TypeScript",
     "license": "ISC",
     "author": "Kunal Sambyal",
-    "type": "commonjs",
-    "main": "index.js",
+    "type": "module",
+    "main": "dist/index.js",
     "scripts": {
-        "js": "node index.js",
-        "dev": "nodemon index.js"
+        "dev": "tsx watch index.ts",
+        "build": "tsc",
+        "start": "node dist/index.js"
     },
     "dependencies": {
         "nodemon": "^3.1.14"
+    },
+    "devDependencies": {
+        "@types/node": "^26.1.1",
+        "tsx": "^4.23.1",
+        "typescript": "^7.0.2"
     }
 }
