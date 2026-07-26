@@ -1,0 +1,21 @@
+{
+    "name": "file-sorting",
+    "version": "1.0.0",
+    "description": "Automatic extension-based file sorting utility built with Node.js & TypeScript",
+    "license": "ISC",
+    "author": "Kunal Sambyal",
+    "type": "module",
+    "main": "dist/index.js",
+    "scripts": {
+        "setup": "node -e \"import('node:fs').then(fs => fs.mkdirSync('Organized', { recursive: true }))\"",
+        "organize": "tsx src/index.ts",
+        "dev": "tsx watch src/index.ts",
+        "build": "tsc",
+        "start": "node dist/index.js"
+    },
+    "devDependencies": {
+        "@types/node": "^26.1.1",
+        "tsx": "^4.23.1",
+        "typescript": "^7.0.2"
+    }
+}

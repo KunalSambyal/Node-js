@@ -22,6 +22,7 @@ Since all backend code in this repository is written in **TypeScript**, follow t
 3. **Step 3: [`mini-projects/`](./mini-projects/) (Hands-on Practice)**
     - Build practical command-line tools using TypeScript and Node.js core APIs.
     - [`cli-notes-app`](./mini-projects/cli-notes-app/): CLI notes manager with process argument parsing and async `fs/promises` persistence.
+    - [`file-sorting`](./mini-projects/file-sorting/): Automatic extension-based file sorting utility with `fs/promises` and `path`.
 
 ---
 
@@ -39,7 +40,8 @@ Node-Js/
 │   ├── data.json          # Sample JSON dataset used for file system & array operations
 │   └── package.json       # Project dependencies & npm scripts
 ├── mini-projects/
-│   └── cli-notes-app/     # CLI Notes App using process.argv & fs/promises persistence
+│   ├── cli-notes-app/     # CLI Notes App using process.argv & fs/promises persistence
+│   └── file-sorting/      # Extension-based file organizer using fs/promises & path
 └── README.md              # Root repository overview (This file)
 ```
 
