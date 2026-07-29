@@ -8,7 +8,7 @@ const EXTENSION_MAP: Record<string, string[]> = {
     Audio: [".mp3", ".m4a"],
     Videos: [".mp4", ".mkv", ".mov"],
     Archives: [".zip", ".rar", ".7z", ".tar"],
-    Images: [".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".ico"],
+    Images: [".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".ico", ".heic"],
     Documents: [
         ".pdf",
         ".doc",
@@ -20,6 +20,7 @@ const EXTENSION_MAP: Record<string, string[]> = {
         ".pptx",
         ".md",
     ],
+    Code: [".py", ".cpp", ".c", ".js", ".ts", ".css", ".html"],
 };
 
 const targetPath = process.argv[2];
