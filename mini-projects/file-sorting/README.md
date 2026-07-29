@@ -14,7 +14,7 @@ Install all required Node.js dependencies:
 npm install
 ```
 
-### Step 2: Create the Target Directory
+### Step 2: Create Default Target Directory
 
 Generate the `Organized` folder automatically by running:
 
@@ -30,7 +30,7 @@ Place or copy all unsorted files and folders (e.g., images, videos, PDFs, zip ar
 
 ### Step 4: Execute the File Organizer
 
-Run the organize script:
+Run the default organize script:
 
 ```bash
 npm run organize
@@ -40,26 +40,31 @@ The script will scan the `Organized` folder and automatically categorize your fi
 
 ---
 
-## Organizing Custom System Folders (e.g., Downloads or Desktop)
+## Organizing Custom System Folders via CLI Arguments (`process.argv`)
 
-If you prefer to organize a folder directly on your system (such as your `Downloads` directory) without copy-pasting files into the project:
+You can pass any custom directory path on your system directly as a command-line argument without editing any source code or copy-pasting files:
 
-1. Open `src/index.ts`.
-2. Locate the `ROOT_DIR` constant at the top of the file:
-
-    ```ts
-    // Default (Project Root Organized folder)
-    // const ROOT_DIR: string = path.join(process.cwd(), "Organized");
-
-    // Custom System Path Example (Windows Downloads folder):
-    const ROOT_DIR: string = "C:/Users/YourUsername/Downloads";
-    ```
-
-3. Save the file and run:
+### Syntax
 
 ```bash
-    npm run organize
+npm run organize "<PATH_TO_YOUR_DIRECTORY>"
 ```
+
+### Examples
+
+#### Windows Example
+
+```bash
+npm run organize "D:\Media\"
+```
+
+#### System Downloads Example
+
+```bash
+npm run organize "C:\Users\YourUsername\Downloads"
+```
+
+> **How it works**: The application parses custom target paths passed via `process.argv[2]`. If no CLI path argument is supplied, it defaults to the `./Organized` directory in the project root.
 
 ---
 
@@ -69,7 +74,7 @@ If you prefer to organize a folder directly on your system (such as your `Downlo
 file-sorting/
 ├── Organized/       # Default target folder for unorganized files
 ├── src/
-│   └── index.ts     # Main file sorting logic
+│   └── index.ts     # Main file sorting logic (reads process.argv[2])
 ├── tsconfig.json    # TypeScript compiler configuration
 ├── package.json
 ├── package-lock.json
@@ -80,26 +85,31 @@ file-sorting/
 
 ## Practiced Concepts
 
-### 1. Asynchronous File System Operations (`node:fs/promises`)
+### 1. Process Control & CLI Arguments (`node:process`)
+
+- Accessing dynamic target paths from command-line arguments using `process.argv[2]`.
+- Falling back to `process.cwd()` when no custom directory is specified.
+
+### 2. Asynchronous File System Operations (`node:fs/promises`)
 
 - Scanning target folders recursively using `fs.readdir()` with `withFileTypes: true` to distinguish files from subdirectories.
 - Creating category directories automatically using `fs.mkdir()` with `{ recursive: true }`.
 - Moving files into categorized folders asynchronously using `fs.rename()`.
 - Checking path availability with `fs.access()` and removing empty processed directories with `fs.rmdir()`.
 
-### 2. Path Manipulation & Conflict Resolution (`node:path`)
+### 3. Path Manipulation & Conflict Resolution (`node:path`)
 
+- Resolving absolute system paths using `path.resolve()`.
 - Extracting extensions using `path.extname()` and parsing file metadata with `path.parse()`.
-- Safe cross-platform path construction using `path.join()`.
-- Implementing duplicate name handling to append collision numbers (e.g. `file (1).png`) and prevent accidental file overwrites.
+- Implementing duplicate name handling to append collision numbers (e.g. `file (1).png`) to prevent file overwrites.
 
-### 3. TypeScript Type System & Data Structures
+### 4. TypeScript Type System & Data Structures
 
 - Defining strongly typed extension maps using `Record<string, string[]>`.
 - Typing async return signatures with `Promise<void>` and `Promise<string>`.
 - Type narrowing inside error handling (`err instanceof Error`).
 
-### 4. CLI Styling & Output Formatting (`node:util`)
+### 5. CLI Styling & Output Formatting (`node:util`)
 
 - Formatting terminal status logs using Node.js built-in `styleText()` utility.
 - Displaying clear visual indicators for file movements, directory cleanups, and completion status.

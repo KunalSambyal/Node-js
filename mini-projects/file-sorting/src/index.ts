@@ -22,7 +22,10 @@ const EXTENSION_MAP: Record<string, string[]> = {
     ],
 };
 
-const ROOT_DIR: string = path.join(process.cwd(), "Organized");
+const targetPath = process.argv[2];
+const ROOT_DIR: string = targetPath
+    ? path.resolve(targetPath)
+    : path.join(process.cwd(), "Organized");
 
 function getCategory(extension: string): string {
     const lowerExt = extension.toLowerCase();
